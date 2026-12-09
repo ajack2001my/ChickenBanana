@@ -1,0 +1,63 @@
+{
+  "name": "chickenbanana",
+  "author": "Adrian Chiang",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "ChickenBanana",
+    "uuid": "1cf9b4d9-7e47-4cfb-b2af-eebe516162f0",
+    "sdkVersion": "3",
+    "watchapp": {
+      "watchface": true
+    },
+    "enableMultiJS": false,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "BG",
+          "file": "images/bw_144x168_bg.png",
+          "targetPlatforms": ["aplite", "flint"]
+        },
+        {
+          "type": "bitmap",
+          "name": "BG",
+          "file": "images/color_144x168_bg.png",
+          "targetPlatforms": ["basalt", "diorite"]
+        },
+        {
+          "type": "bitmap",
+          "name": "BG",
+          "file": "images/chalk_180x180_round_bg.png",
+          "targetPlatforms": ["chalk"]
+        },
+        {
+          "type": "bitmap",
+          "name": "BG",
+          "file": "images/emery_200x228_bg.png",
+          "targetPlatforms": ["emery"]
+        },
+        {
+          "type": "bitmap",
+          "name": "BG",
+          "file": "images/gabbro_260x260_round_bg.png",
+          "targetPlatforms": ["gabbro"]
+        }
+      ]
+    },
+    "messageKeys": []
+  }
+}
